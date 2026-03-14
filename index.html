@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Muskan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:wght@400;500;700&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="intro-screen" id="introScreen" role="dialog" aria-label="Name intro">
+    <p class="intro-mini">A Message From Musharraf</p>
+    <h2 class="intro-name">Muskan</h2>
+    <p class="intro-sub">Every heartbeat sounds softer with your name.</p>
+  </div>
+
+  <div class="ambient"></div>
+  <div class="grain"></div>
+  <div class="rose-rain" id="roseRain" aria-hidden="true"></div>
+  <audio id="bgMusic" src="./assets/Muskan.mp3" preload="auto" loop playsinline></audio>
+  <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="true">Sound: On</button>
+
+  <main class="page">
+    <section class="hero">
+      <div class="hero-panel" id="heroPanel">
+        <div class="sparkle-layer" id="sparkleLayer" aria-hidden="true"></div>
+        <p class="overline">Private Collection</p>
+        <h1>Muskan</h1>
+        <p class="intro">Har beautiful cheez ka ek naam hota hai. Meri duniya me us naam ko Muskan kehte hain.</p>
+        <blockquote class="shayari">
+          To kya hai, kaisi hai, yeh sab baatein fizool hain.<br />
+          Tu jo hai, jaisi bhi hai, mujhe har haal mein qubool hai. ✨
+        </blockquote>
+
+        <div class="card-scene" id="cardScene" role="button" tabindex="0" aria-label="Open the love card">
+          <article class="lux-card" id="luxCard">
+            <div class="card-face card-front">
+              <div class="foil"></div>
+              <p class="front-label">Open this when you want to feel loved</p>
+              <div class="wax-seal">M</div>
+            </div>
+            <div class="card-face card-inside">
+              <div class="inside-border">
+                <p class="inside-kicker">My Forever Feeling</p>
+                <p class="inside-title">I love you, Muskan</p>
+                <div class="inside-divider"><span>&hearts;</span></div>
+                <p class="inside-note">From Musharraf</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="tap-hint">Tap Card To Open</p>
+      </div>
+    </section>
+
+    <section class="section" id="letterSection">
+      <div class="letter">
+        <strong>Dear Muskan,</strong><br />
+        Tumhari smile meri sabse favorite luxury hai. Tumhare saath waqt simple ho kar bhi priceless lagta hai.
+        Jo bhi ban raha hoon, usme tumhari wajah se softness bhi hai, strength bhi.<br /><br />
+        Main perfect nahi, but tumhare liye intentional hoon. Har din tumhe feel karwana chahta hoon
+        ki tum loved ho, valued ho, aur meri duniya me sabse khaas ho.<br /><br />
+        <strong>Forever yours,</strong><br />
+        Musharraf
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="timeline">
+        <div class="moment">
+          <span>Moment 01</span>
+          Jab pehli baar tumse baat hui, tab se duniya thodi better lagne lagi.
+        </div>
+        <div class="moment">
+          <span>Moment 02</span>
+          Tumhari hasi ne mujhe sikhaaya ki sukoon kaisa feel hota hai.
+        </div>
+        <div class="moment">
+          <span>Moment 03</span>
+          Har memory ke end me ek hi thought aata hai: I love you Muskan. ❤️
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="final">
+        <h2>Will You Keep Smiling With Me?</h2>
+        <p>Because with you, every ordinary day feels royal.</p>
+      </div>
+      <div class="footer">Made with love, only for Muskan.</div>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
